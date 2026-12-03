@@ -1,0 +1,254 @@
+.boxx{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.address{
+    color: white;
+    font-size: 2vw;
+    margin-bottom: 2vw;
+    /* background-color: red; */
+}
+.contactus{
+    /* height: 100vh; */
+    /* height: 100vh; */
+    background-color: #1b1b1bc1; /* semi-transparent black */
+    background-image: url('../../public/wallpaperflare.com_wallpaper.jpg');
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: overlay;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Changa", sans-serif;
+    overflow-x: hidden;
+}
+.contactus > h2{
+    padding: 4vw;
+    margin-top: 2vw;
+    font-family: "Changa", sans-serif;
+    font-size: 4vw;
+    text-shadow: 
+    0.125vh 0.125vh 0px var(--e2blue),
+    -0.125vh -0.125vh 0px var(--e2pink);
+    color: var(--e2yellow);
+
+}
+.contactSocial{
+    display: flex;
+    flex-direction: row;
+
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+}
+.map{
+    margin-left: 5vw;
+    /* background-color: violet; */
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.form{
+    /* background-color: red; */
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.form label{
+    margin-top: 2vw;
+    font-size: 1.3vw;
+    color: white;
+    /* background-color: red; */
+    width: 80%;
+    /* align-items: start; */
+}
+.map2{
+    display: none;
+}
+.e2txtBox{
+    color: var(--e2yellow);
+    background-color: var(--d2black2);
+    font-size: 2vw;
+    z-index: 0;
+    width: 80%;
+    font-size: 1.5vw;
+    padding: 0.50vw 2vw;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+}
+.e2txtArea{
+    color: var(--e2yellow);
+    background-color: var(--d2black2);
+    font-size: 2vw;
+    z-index: 0;
+    width: 80%;
+    font-size: 1.5vw;
+    height: 20vh;
+    padding: 0.50vw 2vw;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+}
+.e2button{
+    /* margin: 0.5vw; */
+    width: 80%;
+    background-color: var(--e2yellow);
+    color: var(--d2black2);
+    font-size: 2vw;
+    margin: 1vw 0;
+    padding: 0.5vw 1vw;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+}
+.e2button:hover{
+    background-color: var(--e2yellowhover);
+    cursor: pointer;
+}
+.contactCred{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.5vh;
+    /* background-color: orangered; */
+    color: white;
+    width: 100%;
+    font-size: 1vw;
+    background-color: rgba(0, 0, 0, 0.26);
+}
+.contactMap{
+    width: 100%;
+    color: white;
+    display: grid;
+    height: 100%;
+    /* background-image: url('https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/2f/52/cf2f5243-39c3-8d39-4775-f8cd1453ecfe/logo_maps_ios_color-0-1x_U007emarketing-0-0-0-7-0-0-0-0-85-220-0.png/1200x600wa.png'); */
+    background-size: cover;
+    /* background-color: brown; */
+    
+}
+.confirmButtonBlackText{
+    color: black;
+}
+.contactSocial{
+    color: white;
+    padding: 1.5vh;
+    width: 100%;
+    font-size: 1vw;
+    /* background-color: orange; */
+}
+  .box {
+      position: relative;
+      cursor: pointer;
+    background-color: #222;
+    margin: 0.5vw;
+    margin-top: 1vw;
+    display: flex;
+    flex-direction: row;
+    /* border: 1px solid yellow; */
+    /* height: 20vh; */
+    text-align: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0.2vw 0.2vw var(--e2yellow), inset -0.1vw -0.1vw 0 var(--e2yellow);
+    clip-path: polygon(0.88vw 0%, 100% 0%, 100% 100%, 0% 100%, 0% 0.88vw);
+
+  }
+
+  .box:hover{
+    background-color: var(--e2yellow);
+    color: var(--d2black2);
+  }
+  .box:hover img{
+    filter: brightness(0) invert(0);
+  }
+  .box img{
+    /* margin: 0.5vw; */
+    height: 10vh;
+    width: 10vh;
+
+  }
+
+
+@media (max-width: 768px) {
+    .contactus{
+        overflow-x: hidden;
+        height: fit-content;
+
+    }
+
+
+    .contactus > h2{
+        font-size: 10vw;
+    }
+
+    .contact{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .map{
+        height: 50vw;
+        width: 90vw;
+        
+        
+    }
+
+    .form{
+        width: 99vw;
+
+    }
+    .form label{
+        font-size: 6vw;
+    }
+    .e2txtBox{
+        font-size: 5vw;
+    }
+    .e2txtArea{
+        font-size: 5vw;
+    }
+    .e2button{
+        font-size: 6vw;
+    }
+
+    
+   .map > .contactCred{
+      display: none;
+    }
+    .box{
+        width: 80vw;
+    }
+    .teamGrid{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .map2{
+        display: flex;
+        flex-direction: column;
+        color: white;
+        font-size: 4vw;
+        margin-top: 10vw;
+        padding: 10vw;
+        background-color: black;
+    }
+    .map2 > .contactSocial{
+        font-size: 4vw;
+        margin: 0;
+        padding: 0;
+    }
+    .contactSocial{
+        display: none;
+        
+        font-size: 4vw;
+        margin: 0;
+        padding: 0;
+    }
+    .boxx{
+        grid-template-columns: 1fr;
+    }
+    .map2{
+        display: none;
+    }
+
+}

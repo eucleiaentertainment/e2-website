@@ -1,0 +1,240 @@
+.game {
+    position: relative;
+    height: 100vh;
+    background-color: rgba(255, 208, 0, 0.664);
+    /* semi-transparent orange overlay color */
+    display: flex;
+    flex-direction: row-reverse;
+    overflow: hidden;
+}
+
+.inverted {
+    flex-direction: row;
+}
+
+.colonytwo {
+    background-color: rgba(0, 0, 0, 0.637) !important;
+    /* semi-transparent blue overlay color */
+}
+
+.gameBackgroundContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.gameBackgroundSlide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.activeBackgroundSlide {
+    opacity: 1;
+}
+
+.gameOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: inherit;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.gamelogo {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.gameinfo {
+    position: relative;
+    z-index: 2;
+    width: 60vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4vw;
+    gap: 3vw;
+    color: black;
+    font-family: "Changa", sans-serif;
+}
+
+.gameTextDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2vw;
+    width: 32vw;
+}
+
+.gameTextDetails>h2 {
+    font-size: 3.5vw;
+    margin: 0;
+    font-weight: 800;
+}
+
+.gameTextDetails>h5 {
+    font-size: 1.2vw;
+    width: 100%;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.videoContainer {
+    width: 24vw;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    background: #000;
+}
+
+.videoFrame {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.gameButtonGroup {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5vw;
+    flex-wrap: wrap;
+}
+
+.gamebutton {
+    background-color: var(--d2black2);
+    color: var(--e2yellow);
+    font-size: 1.5vw;
+    z-index: 0;
+    padding: 0.5vw 1vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5vw;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+}
+
+.gamebutton:hover {
+    background-color: var(--e2black);
+    cursor: pointer;
+}
+
+/* Colony Two Red Theme overrides */
+.colonytwo .gameTextDetails>h2 {
+    color: #ef4444;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.colonytwo .gameTextDetails>h5 {
+    color: #fca5a5;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.colonytwo .gamebutton {
+    background-color: var(--d2black2);
+    color: #ef4444;
+}
+
+.colonytwo .gamebutton:hover {
+    background-color: var(--e2black);
+}
+
+.colonytwo .gamebutton img {
+    filter: invert(27%) sepia(94%) saturate(4955%) hue-rotate(350deg) brightness(95%) contrast(94%);
+}
+
+.colonytwo .playDemoButton {
+    background: #ef4444;
+    color: #ffffff;
+    box-shadow: 0 4px 20px rgba(239, 68, 68, 0.4);
+}
+
+.colonytwo .playDemoButton:hover {
+    background: #dc2626;
+    box-shadow: 0 6px 25px rgba(239, 68, 68, 0.6);
+}
+
+.colonytwo .playDemoButton img {
+    filter: brightness(0) invert(1);
+}
+
+@media (max-width: 768px) {
+    .game {
+        height: fit-content;
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .gamelogo {
+        margin-top: 10vw;
+        width: 80vw;
+
+    }
+
+    .gameinfo {
+        width: 90vw;
+        flex-direction: column;
+        align-items: center;
+        gap: 6vw;
+        padding: 4vw 0;
+    }
+
+    .gameTextDetails {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 4vw;
+    }
+
+    .gameTextDetails>h5 {
+        font-size: 4vw;
+        width: 85%;
+    }
+
+    .gameTextDetails>h2 {
+        font-size: 8vw;
+    }
+
+    .videoContainer {
+        width: 80vw;
+        margin-bottom: 8vw;
+    }
+
+    .gameButtonGroup {
+        flex-direction: column;
+        align-items: center;
+        gap: 2vw;
+        width: 100%;
+    }
+
+    .gamebutton {
+        font-size: 6vw;
+        margin-bottom: 2vw;
+    }
+}

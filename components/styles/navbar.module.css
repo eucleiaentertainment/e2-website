@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.foldedbutton {
+    display: inline-block;
+    background-color: var(--e2black);
+    color: var(--e2white);
+    font-family: sans-serif;
+    font-optical-sizing: auto;
+    font-family: "Changa", sans-serif;
+    font-weight: 500;
+    /* padding: 0.0vw 1.5vw; */
+    position: relative;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+    transition: background-color 0.3s;
+    cursor: pointer;
+    border-bottom: 0.25vw solid var(--e2yellow);
+  }
+  
+
+.foldedbutton:hover {
+  background-color: var(--e2black);
+}
+
+.navbarUl{
+  color: var(--e2yellow);
+  /* padding: 0.5vw; */
+  font-size: 1.3vw;
+  display: inline-flex;
+  /* gap: 3vw; */
+}
+.navbarUl li{
+  padding: 0.75vw 1vw;
+}
+.navbarUl > a:hover{
+  color: var(--e2yellow);
+
+}
+.navbarUl > a:FOCUS{
+  color: var(--e2yellow);
+
+}
+  
+.active {
+  background-color: var(--e2yellow);
+  clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+
+  position: relative;
+  /* color: var(--e2yellow); */
+  color: black;
+  /* border-bottom: 0.25vw solid var(--e2yellow); */
+
+}
+.navbar{
+  display: flex;
+  flex-direction: row;
+}
+
+
+@media (max-width: 768px) {
+  .foldedbutton{
+    display: none;
+  }
+    
+}

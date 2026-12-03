@@ -1,0 +1,87 @@
+.aboutus{
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--d2black2);
+}
+
+.e2logo{
+    /* background-color: red; */
+    height: 100%;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.e2info{
+    width: 60vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vw;
+    color: white;
+    font-family: "Changa", sans-serif;
+    /* background-color: violet; */
+}
+
+.e2info > h5{
+    font-size: 1.5vw;
+    width: 75%;
+}
+.e2info > h2{
+    font-size: 4vw;
+    text-shadow: 
+    0.125vh 0.125vh 0px var(--e2blue),
+    -0.125vh -0.125vh 0px var(--e2pink);
+    color: var(--e2yellow);
+
+}
+
+
+.e2button{
+    background-color: var(--e2yellow);
+    color: var(--d2black2);
+    font-size: 2vw;
+    z-index: 0;
+    padding: 0.5vw 1vw;
+    clip-path: polygon(1.5vw 0%, 100% 0%, 100% calc(100% - 1.5vw), calc(100% - 1.5vw) 100%, 0% 100%, 0% 1.5vw);
+}
+.e2button:hover{
+    background-color: var(--e2yellowhover);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .aboutus{
+        height: fit-content;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 4vh;
+    }
+
+    .e2logo{
+        /* margin-top: 10vw; */
+        width: 90vw;
+
+    }
+    .e2info{
+        width: 90vw;
+
+    }
+    .e2info > h5{
+        font-size: 4vw;
+        /* width: 75vw; */
+        text-align: justify;
+    }
+    .e2info > h2{
+        font-size: 8vw;
+    }
+    .e2button{
+        font-size: 6vw;
+        /* margin-bottom: 10vw; */
+    }
+    
+}
