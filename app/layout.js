@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Eucleia Entertainment",
-  description: "Eucleia Entertainment",
+  description: "COLONY 2 Available on Steam !! Eucleia Entertainment is a passionate indie game studio dedicated to crafting unique and immersive gaming experiences. With a focus on creativity, storytelling, and player engagement, we strive to push the boundaries of what games can achieve.",
 };
 
 export default function RootLayout({ children }) {
